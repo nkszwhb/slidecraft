@@ -24,17 +24,17 @@
     "office:check": "tsx scripts/check-officecli.ts"
   },
   "dependencies": {
-    "@fontsource-variable/inter": "^5.2.8",
-    "@officecli/officecli": "1.0.158",
-    "dotenv": "^18.0.9",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@officecli/officecli": "1.0.164",
+    "dotenv": "^18.0.10",
     "jszip": "^3.10.2",
     "lucide-vue-next": "^1.0.0",
-    "nuxt": "4.6.2",
-    "pg-boss": "^12.38.0",
+    "nuxt": "4.7.1",
+    "pg-boss": "^12.41.0",
     "postgres": "^3.4.9",
     "pptxgenjs": "^4.0.1",
     "unpdf": "^1.9.1",
-    "vue": "^3.5.44",
+    "vue": "^3.5.47",
     "zod": "^4.6.7"
   },
   "devDependencies": {
